@@ -2,7 +2,7 @@
 
 # Hi, I'm **Raj Kundur** 👋
 
-### Software Engineer • Full-Stack Developer • AI/ML Enthusiast
+### Software Engineer • Full-Stack Developer • AI Engineer
 
 Master's student in Computer Science at **California State University, Long Beach**
 
