@@ -6,7 +6,7 @@
 
 Master's student in Computer Science at **California State University, Long Beach**
 
-Bringing the change soon : )
+Bringing the change soon :')
 
 <p>
   <a href="https://instagram.com/_rk.58_">
