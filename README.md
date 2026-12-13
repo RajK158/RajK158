@@ -118,6 +118,18 @@ Bringing the change soon : )
 
 ## 🚀 Featured Projects
 
+### 💰 AFIP — Agentic Financial Intelligence Platform
+
+An agentic AI-powered personal finance platform designed to reconcile transactions, detect financial anomalies, investigate discrepancies with supporting evidence, simulate cash flow, and identify personalized cashback and savings opportunities.
+
+**Status:** In development
+
+**Planned Tech:** Next.js • TypeScript • Python • FastAPI • PostgreSQL • Redis • LangGraph • Gemini API • MCP • Docker
+
+[View Repository](https://github.com/RajK158/agentic-financial-intelligence)
+
+---
+
 ### ⚡ Ruptiq
 
 A Go-based performance testing platform for distributed systems. Ruptiq runs k6 workloads while sampling Prometheus metrics, then analyzes saved runs offline to surface evidence-backed bottleneck hypotheses. Its guided workflow compares a baseline with a candidate run after you make a change, with evidence pointers and SHA-256 hashes for traceability.
